@@ -2320,5 +2320,34 @@
         ],
         "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Everton vs Liverpool \u2794 2\n\u2022 Real Sociedad vs Sevilla \u2794 1\n\u2022 Como vs Juventus \u2794 1\n",
         "tickets": []
+    },
+    "2026-11-30": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Lillestrom vs Ham-Kam** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Be\u015fikta\u015f vs Galatasaray** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Benfica vs Famalicao** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Fakel vs Spartak Moscow \u2794 2\n\u2022 Universitatea Craiova vs Dinamo Bucuresti \u2794 1\n\u2022 Oviedo vs Celta De Vigo Ii \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Lillestrom vs Ham-Kam",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Be\u015fikta\u015f vs Galatasaray",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Benfica vs Famalicao",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
