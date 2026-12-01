@@ -2349,5 +2349,34 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-01": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Notts County vs Afc Wimbledon** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Huddersfield vs Stevenage** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Reading vs Doncaster** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Notts County vs Afc Wimbledon \u2794 1\n\u2022 Reading vs Doncaster \u2794 1\n\u2022 Blackpool vs Luton \u2794 2\n\ud83d\udd04 [RESERVE PICK]: Grimsby vs Colchester \u2794 1\n\n\ud83d\udee1\ufe0f **Ticket 2: Premium Slip (50% of Daily Stake)**\n\u2022 Chesterfield vs Exeter City \u2794 1\n\u2022 Plymouth vs Bromley \u2794 1\n\u2022 Oxford United vs Sheffield Wednesday \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Notts County vs Afc Wimbledon",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Huddersfield vs Stevenage",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Reading vs Doncaster",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
