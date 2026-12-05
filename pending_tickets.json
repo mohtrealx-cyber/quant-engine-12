@@ -2462,5 +2462,55 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-05": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Manchester United vs Coventry** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Golsinyali + Vitibet`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26a0\ufe0f SoccerVista backed: 2\n",
+            "\u2022 **Frosinone vs Inter** \u2794 2\n  \u21b3 \u2705 Backed by: `Zulubet + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa Statarea: Not Listed\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Napoli vs Lecce** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Barcelona vs Celta Vigo** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Aston Villa vs Crystal Palace** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Golsinyali + Vitibet + SoccerVista`\n  \u21b3 \u26aa Zulubet: Not Listed\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Villarreal vs Real Sociedad** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa Zulubet: Not Listed\n  \u21b3 \u26aa WinDrawWin: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Villarreal vs Real Sociedad \u2794 1\n\u2022 Manchester United vs Coventry \u2794 1\n\u2022 Polessya vs Epitsentr Dunayivtsi \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Sc Freiburg vs 1899 Hoffenheim \u2794 1\n\n\ud83d\udee1\ufe0f **Ticket 2: Premium Slip (50% of Daily Stake)**\n\u2022 Middlesbrough vs Derby \u2794 1\n\u2022 Maccabi Tel Aviv vs Ironi Tiberias \u2794 1\n\u2022 Monza vs Como \u2794 2\n\ud83d\udd04 [RESERVE PICK]: Bournemouth vs Hull City \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Manchester United vs Coventry",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Frosinone vs Inter",
+                "prediction": "2",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Napoli vs Lecce",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Barcelona vs Celta Vigo",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Aston Villa vs Crystal Palace",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Villarreal vs Real Sociedad",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
