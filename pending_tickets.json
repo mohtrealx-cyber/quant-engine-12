@@ -2597,5 +2597,34 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-07": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Viborg vs Sonderjyske** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Fiorentina vs Cagliari** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Sevilla vs Malaga** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Drita vs Dukagjini \u2794 1\n\u2022 Prishtina vs Gjilani \u2794 1\n\u2022 I\u011fd\u0131r Fk vs Sivasspor \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Kas\u0131mpa\u015fa vs G\u00f6ztepe \u2794 1\n\n\ud83d\udee1\ufe0f **Ticket 2: Premium Slip (50% of Daily Stake)**\n\u2022 Safa Baku vs Neftchi Baku \u2794 2\n\u2022 Ludogorets vs Cherno More Varna \u2794 1\n\u2022 Hnk Rijeka vs Nk Lokomotiva Zagreb \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Maccabi Kiryat Gat vs Hapoel Kfar Shalem \u2794 2\n",
+        "tickets": [
+            {
+                "match": "Viborg vs Sonderjyske",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Fiorentina vs Cagliari",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Sevilla vs Malaga",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
