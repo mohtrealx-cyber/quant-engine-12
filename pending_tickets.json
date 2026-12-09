@@ -2760,5 +2760,20 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-09": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Southampton vs Burnley** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Castellon vs Eibar \u2794 1\n\u2022 Granada Cf vs Tenerife \u2794 1\n\u2022 Yeovil vs Wealdstone \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Vfb Stuttgart vs Lille \u2794 1\n\n\ud83d\udee1\ufe0f **Ticket 2: Premium Slip (50% of Daily Stake)**\n\u2022 Barrow vs Tamworth \u2794 1\n\u2022 Hellas Verona vs Avellino \u2794 1\n\u2022 Lens vs Bodo/Glimt \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Southampton vs Burnley",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
