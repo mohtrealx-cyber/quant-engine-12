@@ -2968,5 +2968,27 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-14": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Benfica vs Sc Braga** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Juventus vs Monza** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKETS (BOT B)** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Ticket 1: Premium Slip (50% of Daily Stake)**\n\u2022 Benfica vs Sc Braga \u2794 1\n\u2022 Ferencvarosi Tc vs Puskas Academy \u2794 1\n\u2022 Eldense vs Fc Andorra \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Benfica vs Sc Braga",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Juventus vs Monza",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
